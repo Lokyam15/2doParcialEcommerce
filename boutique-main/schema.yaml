@@ -1,0 +1,7 @@
+openapi: 3.0.3
+info:
+  title: Boutique API
+  version: 1.0.0
+  description: API RESTful para catálogo, ventas, inventario, créditos y envíos.
+paths: {}
+components: {}
